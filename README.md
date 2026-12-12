@@ -78,13 +78,13 @@ I build practical software at the intersection of **AI, Web3, and SaaS**—focus
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=loftyabhi&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=loftyabhi&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=loftyabhi&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=loftyabhi&theme=tokyonight&hide_border=false&count_private=true" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=loftyabhi&theme=tokyonight&hide_border=false" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=loftyabhi&theme=tokyonight&hide_border=false&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=loftyabhi&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-liard-delta.vercel.app/?username=loftyabhi&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -101,5 +101,5 @@ I build practical software at the intersection of **AI, Web3, and SaaS**—focus
 Open to collaborations and interesting builds—feel free to reach out.
 
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=loftyabhi&icon=0&color=0" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=loftyabhi&style=for-the-badge&color=007ACC" alt="Profile Views" />
 </p>
